@@ -33,7 +33,7 @@ public partial class ListPage : ContentPage
         var slist = (ShopList)BindingContext;
         slist.Date = DateTime.UtcNow;
         Shop selectedShop = (ShopPicker.SelectedItem as Shop);
-        slist.ShopID = selectedShop.ID
+        slist.ShopID = selectedShop.ID;
         await App.Database.SaveShopListAsync(slist);
         await Navigation.PopAsync();
     }
